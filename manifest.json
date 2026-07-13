@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "HTML Email Inserter for Outlook",
+  "version": "1.0.0",
+  "description": "Load an HTML file or paste HTML code, then copy it to the clipboard or insert it directly into a webmail compose window (Outlook on the web, Gmail).",
+  "permissions": ["activeTab", "scripting", "clipboardWrite"],
+  "host_permissions": [
+    "*://outlook.office.com/*",
+    "*://outlook.office365.com/*",
+    "*://outlook.live.com/*",
+    "*://mail.google.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Insert HTML Email"
+  }
+}

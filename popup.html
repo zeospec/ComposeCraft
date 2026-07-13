@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>HTML Email Inserter</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-icon">✉</div>
+    <div>
+      <h1>HTML Email Inserter</h1>
+      <p class="subtitle">Load an email, then drop it into your compose window</p>
+    </div>
+  </header>
+
+  <section class="step">
+    <div class="step-label"><span class="step-num">1</span>Select an HTML file</div>
+    <div class="file-row">
+      <label class="file-btn" for="fileInput">Choose File</label>
+      <input type="file" id="fileInput" accept=".html,.htm,text/html" hidden />
+      <span id="fileName" class="file-name">No file selected</span>
+    </div>
+  </section>
+
+  <div class="divider"><span>OR</span></div>
+
+  <section class="step">
+    <div class="step-label"><span class="step-num">2</span>Paste your HTML code</div>
+    <textarea id="htmlInput" rows="9" placeholder="Paste the full HTML source of your email here..."></textarea>
+  </section>
+
+  <label class="switch-row">
+    <span class="switch">
+      <input type="checkbox" id="replaceExisting" />
+      <span class="slider"></span>
+    </span>
+    Replace existing compose content
+  </label>
+
+  <div class="button-row">
+    <button id="copyBtn" class="btn secondary">
+      <span class="btn-icon" aria-hidden="true">⧉</span> Copy to Clipboard
+    </button>
+    <button id="insertBtn" class="btn primary">
+      <span class="btn-icon" aria-hidden="true">⏎</span> Insert into Compose
+    </button>
+  </div>
+
+  <div id="status" class="status" hidden></div>
+
+  <div class="hint-card">
+    <p><span class="hint-icon" aria-hidden="true">ⓘ</span><span><strong>Desktop Outlook</strong> — Copy to Clipboard, then click the compose body and press Ctrl+V.</span></p>
+    <p><span class="hint-icon" aria-hidden="true">ⓘ</span><span><strong>Outlook Web / Gmail</strong> — open compose in that tab, then click Insert into Compose.</span></p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
