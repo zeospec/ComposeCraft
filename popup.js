@@ -22,7 +22,7 @@ fileInput.addEventListener("change", async () => {
 copyBtn.addEventListener("click", async () => {
   const html = htmlInput.value;
   if (!html.trim()) {
-    setStatus("Nothing to copy — load a file or paste HTML first.", "err");
+    setStatus("Nothing to copy: load a file or paste HTML first.", "err");
     return;
   }
   try {
@@ -41,7 +41,7 @@ copyBtn.addEventListener("click", async () => {
 insertBtn.addEventListener("click", async () => {
   const html = htmlInput.value;
   if (!html.trim()) {
-    setStatus("Nothing to insert — load a file or paste HTML first.", "err");
+    setStatus("Nothing to insert: load a file or paste HTML first.", "err");
     return;
   }
 
@@ -65,7 +65,7 @@ insertBtn.addEventListener("click", async () => {
     } else {
       const reason = result && result.error ? result.error : "Unknown error.";
       setStatus(
-        `Couldn't insert automatically (${reason}) — open the compose window in this tab, or use "Copy HTML to Clipboard" and paste manually.`,
+        `Couldn't insert automatically (${reason}). Open the compose window in this tab, or use "Copy HTML to Clipboard" and paste manually.`,
         "err"
       );
     }
@@ -93,21 +93,29 @@ function stripTags(html) {
 function insertHtmlIntoActiveEditor(html, replace) {
   const selectors = [
     'div[aria-label="Message body"][contenteditable="true"]', // Outlook on the web
-    'div[aria-label="Message Body"][contenteditable="true"]',
-    'div[g_editable="true"][aria-label="Message Body"]', // Gmail
-    'div[contenteditable="true"][role="textbox"]',
+    'div[aria-label="Message Body"][contenteditable="true"]', // Gmail
+    'div[contenteditable="true"][role="textbox"]', // generic rich-text editors
     'div[contenteditable="true"]',
   ];
 
+  // A page can have more than one contenteditable at once (signature editor,
+  // an inline reply, a search box). Prefer the largest visible one, since the
+  // compose body is reliably bigger than those.
   let editor = null;
+  let bestArea = 0;
   for (const selector of selectors) {
     const candidates = Array.from(document.querySelectorAll(selector)).filter(
       (el) => el.offsetParent !== null
     );
-    if (candidates.length) {
-      editor = candidates[0];
-      break;
+    for (const el of candidates) {
+      const rect = el.getBoundingClientRect();
+      const area = rect.width * rect.height;
+      if (area > bestArea) {
+        bestArea = area;
+        editor = el;
+      }
     }
+    if (editor) break;
   }
 
   if (!editor) {
