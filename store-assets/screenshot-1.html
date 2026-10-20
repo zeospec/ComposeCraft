@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ComposeCraft Screenshot 1</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 1280px;
+      height: 800px;
+      overflow: hidden;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      background: linear-gradient(135deg, #0b4f8a 0%, #0f6cbd 45%, #4aa3e8 100%);
+      color: #fff;
+      position: relative;
+    }
+    .bg-pattern {
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 15% 20%, rgba(255,255,255,0.12) 0, transparent 40%),
+        radial-gradient(circle at 85% 75%, rgba(255,255,255,0.1) 0, transparent 35%);
+    }
+    .frame {
+      position: relative;
+      z-index: 1;
+      height: 100%;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      align-items: center;
+      padding: 56px 64px;
+      gap: 40px;
+    }
+    .copy h1 {
+      font-size: 52px;
+      font-weight: 700;
+      letter-spacing: -1.2px;
+      line-height: 1.1;
+      margin-bottom: 18px;
+    }
+    .copy p {
+      font-size: 22px;
+      line-height: 1.45;
+      max-width: 480px;
+      opacity: 0.95;
+      margin-bottom: 28px;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .pill {
+      background: rgba(255,255,255,0.16);
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .popup-wrap {
+      display: flex;
+      justify-content: center;
+    }
+    .popup {
+      width: 380px;
+      background: #fff;
+      color: #1b1b1b;
+      border-radius: 16px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.28);
+      padding: 18px 20px 16px;
+      overflow: hidden;
+    }
+    .app-header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+    .app-icon {
+      width: 36px; height: 36px; border-radius: 9px;
+      box-shadow: 0 2px 6px rgba(15,108,189,0.35);
+    }
+    .app-header h2 { font-size: 15px; font-weight: 600; }
+    .subtitle { margin-top: 2px; font-size: 11.5px; color: #5f6368; }
+    .step-label {
+      display: flex; align-items: center; gap: 8px;
+      font-weight: 600; font-size: 12.5px; margin-bottom: 8px;
+    }
+    .step-num {
+      width: 18px; height: 18px; border-radius: 50%;
+      background: #eaf3fc; color: #0f6cbd;
+      font-size: 11px; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .file-row { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .file-btn {
+      padding: 7px 14px; border-radius: 6px; border: 1px solid #e1e3e6;
+      background: #f7f8f9; font-size: 12px; font-weight: 600;
+    }
+    .file-name { font-size: 11.5px; color: #5f6368; }
+    .divider {
+      display: flex; align-items: center; color: #b8bbbf;
+      font-size: 10.5px; font-weight: 600; margin: 4px 0 12px;
+    }
+    .divider::before, .divider::after {
+      content: ""; flex: 1; height: 1px; background: #e1e3e6;
+    }
+    .divider span { padding: 0 10px; }
+    textarea {
+      width: 100%; height: 110px; border: 1px solid #e1e3e6; border-radius: 8px;
+      padding: 10px 12px; font-family: Consolas, monospace; font-size: 11px;
+      color: #1b1b1b; resize: none; margin-bottom: 12px; background: #fafbfc;
+    }
+    .switch-row {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 12px; margin-bottom: 14px;
+    }
+    .switch {
+      width: 34px; height: 19px; background: #ccced2; border-radius: 999px; position: relative;
+    }
+    .switch::after {
+      content: ""; position: absolute; width: 15px; height: 15px;
+      left: 2px; top: 2px; background: #fff; border-radius: 50%;
+    }
+    .button-row { display: flex; gap: 8px; margin-bottom: 10px; }
+    .btn {
+      flex: 1; text-align: center; padding: 9px 8px; border-radius: 7px;
+      font-size: 12px; font-weight: 600; border: 1px solid transparent;
+    }
+    .btn.secondary { background: #fff; color: #0f6cbd; border-color: #0f6cbd; }
+    .btn.primary { background: #0f6cbd; color: #fff; }
+    .status {
+      background: #eaf7ea; color: #0f7b0f; padding: 8px 10px;
+      border-radius: 6px; font-size: 12px; margin-bottom: 10px;
+    }
+    .hint {
+      background: #eaf3fc; border-radius: 8px; padding: 10px 12px;
+      font-size: 11px; color: #2b4a63; line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-pattern"></div>
+  <div class="frame">
+    <div class="copy">
+      <h1>Drop HTML emails into any compose window</h1>
+      <p>Load a template or paste HTML, then insert into Gmail / Outlook Web — or copy for desktop Outlook.</p>
+      <div class="pills">
+        <span class="pill">No account</span>
+        <span class="pill">Works offline</span>
+        <span class="pill">Local only</span>
+      </div>
+    </div>
+    <div class="popup-wrap">
+      <div class="popup">
+        <div class="app-header">
+          <img class="app-icon" src="../icons/icon48.png" alt="" />
+          <div>
+            <h2>ComposeCraft</h2>
+            <p class="subtitle">Load an email, then drop it into any compose window</p>
+          </div>
+        </div>
+        <div class="step-label"><span class="step-num">1</span>Select an HTML file</div>
+        <div class="file-row">
+          <span class="file-btn">Choose File</span>
+          <span class="file-name">newsletter-march.html</span>
+        </div>
+        <div class="divider"><span>OR</span></div>
+        <div class="step-label"><span class="step-num">2</span>Paste your HTML code</div>
+        <textarea readonly>&lt;table width="100%"&gt;
+  &lt;tr&gt;&lt;td style="padding:24px"&gt;
+    &lt;h1&gt;Spring sale&lt;/h1&gt;
+    &lt;p&gt;Save 30% this week only.&lt;/p&gt;
+  &lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</textarea>
+        <label class="switch-row"><span class="switch"></span> Replace existing compose content</label>
+        <div class="button-row">
+          <span class="btn secondary">⧉ Copy to Clipboard</span>
+          <span class="btn primary">⏎ Insert into Compose</span>
+        </div>
+        <div class="status">Inserted into the compose window.</div>
+        <div class="hint">Outlook Web / Gmail: open compose in that tab, then click Insert into Compose.</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

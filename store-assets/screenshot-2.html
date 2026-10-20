@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ComposeCraft Screenshot 2</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 1280px;
+      height: 800px;
+      overflow: hidden;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      background: #e8eef5;
+      color: #1b1b1b;
+    }
+    .chrome {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    .tabbar {
+      background: #d8dee8;
+      padding: 10px 14px 0;
+      display: flex;
+      gap: 6px;
+    }
+    .tab {
+      background: #fff;
+      border-radius: 10px 10px 0 0;
+      padding: 10px 18px;
+      font-size: 13px;
+      color: #3c4043;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 220px;
+    }
+    .tab .dot { width: 10px; height: 10px; border-radius: 50%; background: #ea4335; }
+    .toolbar {
+      background: #fff;
+      border-bottom: 1px solid #dadce0;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .nav { color: #5f6368; font-size: 18px; letter-spacing: 4px; }
+    .omnibox {
+      flex: 1;
+      background: #f1f3f4;
+      border-radius: 20px;
+      padding: 9px 18px;
+      font-size: 13px;
+      color: #3c4043;
+    }
+    .ext-btn {
+      width: 36px; height: 36px; border-radius: 8px;
+      background: #eaf3fc; border: 1px solid #b7d4ef;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 0 0 3px rgba(15,108,189,0.18);
+    }
+    .ext-btn img { width: 22px; height: 22px; border-radius: 5px; }
+    .workspace {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 400px;
+      gap: 0;
+      min-height: 0;
+    }
+    .mail {
+      background: #fff;
+      margin: 24px;
+      border-radius: 12px;
+      border: 1px solid #dadce0;
+      box-shadow: 0 8px 24px rgba(60,64,67,0.08);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .mail-top {
+      padding: 16px 20px;
+      border-bottom: 1px solid #eceff1;
+      font-size: 14px;
+      color: #5f6368;
+    }
+    .mail-top strong { color: #202124; font-size: 18px; display: block; margin-bottom: 10px; }
+    .field { margin-top: 6px; }
+    .body {
+      flex: 1;
+      padding: 28px 32px;
+      background: #fff;
+    }
+    .email-card {
+      max-width: 560px;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .email-hero {
+      background: linear-gradient(120deg, #0f6cbd, #3d9be0);
+      color: #fff;
+      padding: 28px 24px;
+    }
+    .email-hero h3 { font-size: 26px; margin-bottom: 8px; }
+    .email-hero p { opacity: 0.92; font-size: 14px; }
+    .email-body { padding: 20px 24px; font-size: 14px; color: #374151; line-height: 1.55; }
+    .cta {
+      display: inline-block;
+      margin-top: 14px;
+      background: #0f6cbd;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 13px;
+    }
+    .side {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 40px 24px 24px;
+      position: relative;
+    }
+    .pointer {
+      position: absolute;
+      top: 18px;
+      right: 48px;
+      background: #0f6cbd;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+    .popup {
+      width: 360px;
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.18);
+      border: 1px solid #e1e3e6;
+      padding: 16px 18px;
+      margin-top: 20px;
+    }
+    .app-header { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+    .app-icon { width: 32px; height: 32px; border-radius: 8px; }
+    .app-header h2 { font-size: 14px; }
+    .subtitle { font-size: 11px; color: #5f6368; margin-top: 2px; }
+    .status {
+      background: #eaf7ea; color: #0f7b0f; padding: 8px 10px;
+      border-radius: 6px; font-size: 12px; margin: 10px 0;
+    }
+    .btn-row { display: flex; gap: 8px; }
+    .btn {
+      flex: 1; text-align: center; padding: 9px 6px; border-radius: 7px;
+      font-size: 12px; font-weight: 600;
+    }
+    .btn.secondary { border: 1px solid #0f6cbd; color: #0f6cbd; }
+    .btn.primary { background: #0f6cbd; color: #fff; }
+    .caption {
+      position: absolute;
+      left: 48px;
+      bottom: 28px;
+      background: rgba(15, 108, 189, 0.95);
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 600;
+      box-shadow: 0 8px 20px rgba(15,108,189,0.35);
+    }
+  </style>
+</head>
+<body>
+  <div class="chrome">
+    <div class="tabbar">
+      <div class="tab"><span class="dot"></span> Gmail — Compose</div>
+    </div>
+    <div class="toolbar">
+      <div class="nav">← → ↻</div>
+      <div class="omnibox">mail.google.com/mail/u/0/#inbox?compose=new</div>
+      <div class="ext-btn"><img src="../icons/icon32.png" alt="" /></div>
+    </div>
+    <div class="workspace">
+      <div class="mail">
+        <div class="mail-top">
+          <strong>New Message</strong>
+          <div class="field">To: team@example.com</div>
+          <div class="field">Subject: Spring campaign ready</div>
+        </div>
+        <div class="body">
+          <div class="email-card">
+            <div class="email-hero">
+              <h3>Spring sale</h3>
+              <p>Save 30% this week only — curated for your inbox.</p>
+            </div>
+            <div class="email-body">
+              Your HTML template renders as rich email content inside the compose window — no broken markup, no plain-text paste.
+              <div class="cta">Shop the collection</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="side">
+        <div class="pointer">Extension popup</div>
+        <div class="popup">
+          <div class="app-header">
+            <img class="app-icon" src="../icons/icon48.png" alt="" />
+            <div>
+              <h2>ComposeCraft</h2>
+              <p class="subtitle">Insert HTML into this compose tab</p>
+            </div>
+          </div>
+          <div class="status">Inserted into the compose window.</div>
+          <div class="btn-row">
+            <span class="btn secondary">Copy to Clipboard</span>
+            <span class="btn primary">Insert into Compose</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="caption">One click: HTML → rich email in Gmail or Outlook Web</div>
+  </div>
+</body>
+</html>

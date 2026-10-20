@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ComposeCraft Screenshot 3</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 1280px;
+      height: 800px;
+      overflow: hidden;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      background: #f4f6f8;
+      color: #1b1b1b;
+    }
+    .wrap {
+      height: 100%;
+      padding: 56px 64px;
+      display: flex;
+      flex-direction: column;
+    }
+    h1 {
+      font-size: 40px;
+      letter-spacing: -0.8px;
+      margin-bottom: 10px;
+      color: #0c3d66;
+    }
+    .lead {
+      font-size: 18px;
+      color: #5f6368;
+      margin-bottom: 36px;
+      max-width: 720px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      flex: 1;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #e1e3e6;
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 10px 28px rgba(15, 40, 70, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .num {
+      width: 36px; height: 36px; border-radius: 50%;
+      background: #eaf3fc; color: #0f6cbd;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 16px;
+    }
+    .card h2 { font-size: 22px; }
+    .card p { color: #5f6368; font-size: 15px; line-height: 1.5; flex: 1; }
+    .tag {
+      align-self: flex-start;
+      background: #eaf3fc;
+      color: #0f6cbd;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 999px;
+    }
+    .footer {
+      margin-top: 28px;
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+    .footer img { width: 40px; height: 40px; border-radius: 10px; }
+    .footer span { font-size: 15px; color: #3c4043; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Three steps. No account. No servers.</h1>
+    <p class="lead">Your HTML stays on your machine — ComposeCraft never uploads templates, drafts, or personal data.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="num">1</div>
+        <h2>Load HTML</h2>
+        <p>Choose an .html email file or paste the source into the popup.</p>
+        <span class="tag">File or paste</span>
+      </div>
+      <div class="card">
+        <div class="num">2</div>
+        <h2>Insert or copy</h2>
+        <p>Insert into the open Gmail / Outlook Web compose window, or copy rich HTML to the clipboard.</p>
+        <span class="tag">Web + desktop</span>
+      </div>
+      <div class="card">
+        <div class="num">3</div>
+        <h2>Send</h2>
+        <p>Paste into desktop Outlook with Ctrl+V, or send from the web compose window as usual.</p>
+        <span class="tag">Ready to send</span>
+      </div>
+    </div>
+    <div class="footer">
+      <img src="../icons/icon48.png" alt="" />
+      <span>ComposeCraft — HTML email, without the paste pain</span>
+    </div>
+  </div>
+</body>
+</html>
