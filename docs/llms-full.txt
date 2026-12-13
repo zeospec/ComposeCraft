@@ -8,7 +8,7 @@
 - Privacy Policy: https://composecraft.zeospec.com/privacy-policy.html
 - Creator: Arun Teja Godavarthi (ZeoSpec), https://zeospec.com
 - Support: https://buymeacoffee.com/zeospec
-- Version: 1.1.0
+- Version: 1.1.1
 
 ---
 

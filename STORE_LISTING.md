@@ -12,25 +12,38 @@ https://composecraft.zeospec.com/privacy-policy.html
 
 Until Pages is live, you can also paste the contents of `docs/privacy-policy.html` into a **public** Google Doc and use that share link instead.
 
+## Title (`manifest.json` `name`)
+
+```
+ComposeCraft: Insert HTML for Gmail & Outlook
+```
+
 ## Short description (manifest / store, max 132 chars)
 
-Insert HTML emails into Outlook, Gmail, or any compose window, or copy the code to your clipboard for desktop mail apps.
+Load or paste HTML email templates and newsletters, render them in Gmail or Outlook Web, or copy rich HTML for Desktop Outlook.
 
 ## Detailed description
 
-ComposeCraft turns any HTML email template into a ready-to-send message in seconds.
+ComposeCraft inserts rendered HTML email templates into Gmail, Outlook on the web, and Desktop Outlook without raw tags showing up as plain text.
 
-Load an .html file or paste HTML code directly, then either:
+How it works:
+1. Choose or drag-and-drop an .html / .htm file, or paste your HTML email code directly into the popup.
+2. Click "Insert into Compose" while a Gmail or Outlook Web draft is open, OR
+3. Click "Copy to Clipboard" and press Ctrl+V (or ⌘V on Mac) inside Desktop Outlook, Apple Mail, or any rich-text editor.
 
-• Copy it to your clipboard, formatted and ready to paste (Ctrl+V / ⌘V) into desktop Outlook or any other rich-text compose window
-• Insert it directly into the active tab’s compose editor when you’re working in Outlook on the web or Gmail
-
-No sign-up, no accounts, no data collection. Your HTML never leaves your browser: it’s read from the file or textarea you provide and either written to the system clipboard or inserted into the page you’re already viewing.
+Key features:
+• Works with Gmail (mail.google.com) and Outlook on the web (outlook.office.com, outlook.office365.com, outlook.live.com)
+• Preserves <head> <style> blocks and <body> styles, background colors (bgcolor), text color, and dir attributes when inserting full HTML documents
+• Writes both formatted text/html and a clean plain-text fallback to your system clipboard
+• Append at your cursor position (keeping signatures) or toggle "Replace existing compose content" to overwrite a draft
+• 100% local and private: no sign-up, no accounts, no analytics, and no remote servers. Your HTML never leaves your browser.
 
 Built for:
-• Marketers and comms teams pasting newsletter templates into Outlook
-• Developers testing HTML email markup across real compose windows
-• Anyone who’s tired of HTML email code turning into plain text when pasted
+• Marketers and comms teams sending newsletter templates from Gmail or Outlook
+• Developers testing responsive HTML email markup across real compose windows
+• Anyone tired of HTML email code pasting as plain text
+
+Website: https://composecraft.zeospec.com/
 
 ## Category
 
@@ -70,5 +83,5 @@ Lets a user load or paste HTML email source and insert the rendered content into
 ## Package to upload
 
 ```
-release/ComposeCraft-1.1.0.zip
+release/ComposeCraft-1.1.1.zip
 ```

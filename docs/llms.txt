@@ -8,7 +8,7 @@
 - Source Repository: https://github.com/zeospec/ComposeCraft
 - Privacy Policy: https://composecraft.zeospec.com/privacy-policy.html
 - Support: https://buymeacoffee.com/zeospec
-- Current Version: 1.1.0
+- Current Version: 1.1.1
 - Price: Free (no accounts or subscriptions)
 - Privacy: Zero user data collected, zero analytics, zero remote servers; all processing happens locally in the browser.
 

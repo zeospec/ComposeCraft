@@ -35,7 +35,7 @@ The store requires a **public HTTPS URL**. This repo includes the full site in `
 ## 3. Upload the package
 
 1. Dashboard → **New item**
-2. Upload: `release/ComposeCraft-1.1.0.zip`
+2. Upload: `release/ComposeCraft-1.1.1.zip`
 3. Confirm the package validates (manifest at ZIP root)
 
 ## 4. Fill the Store listing tab
