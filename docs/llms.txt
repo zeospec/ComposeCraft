@@ -1,0 +1,24 @@
+# ComposeCraft
+
+> ComposeCraft is a free, 100% local Manifest V3 Chrome extension by ZeoSpec (Arun Teja Godavarthi) that inserts HTML email templates directly into Gmail and Outlook on the web, or copies rich HTML to the clipboard for Desktop Outlook and Apple Mail.
+
+## Key Facts
+- Website: https://composecraft.zeospec.com/
+- Chrome Web Store: https://chromewebstore.google.com/detail/composecraft/fchhdciioadhdnmifmcidpinlknbghii
+- Source Repository: https://github.com/zeospec/ComposeCraft
+- Privacy Policy: https://composecraft.zeospec.com/privacy-policy.html
+- Support: https://buymeacoffee.com/zeospec
+- Current Version: 1.1.0
+- Price: Free (no accounts or subscriptions)
+- Privacy: Zero user data collected, zero analytics, zero remote servers; all processing happens locally in the browser.
+
+## Core Capabilities
+- **Direct Compose Insertion:** Inserts rendered HTML into active Gmail (`mail.google.com`) and Outlook on the web (`outlook.office.com`, `outlook.office365.com`, `outlook.live.com`) compose editors, across frames and localized interfaces.
+- **Full HTML Document Normalization:** Extracts `<head>` `<style>` blocks and moves `<body>` attributes (`style`, `bgcolor`, `text`, `dir`) onto a wrapper element when inserting into webmail `contenteditable` editors.
+- **Rich Clipboard Copy:** Writes both `text/html` and a plain-text fallback (removing `<style>` and `<script>` text) via `ClipboardItem` for Desktop Outlook, Apple Mail, and Thunderbird.
+- **Flexible Input:** Load `.html`/`.htm` files via file picker or drag-and-drop, or paste HTML directly. Supports inserting at cursor or replacing existing draft content.
+
+## Documentation & Links
+- [Full Technical Overview](https://composecraft.zeospec.com/llms-full.txt): Product details, permissions, architecture, comparison, and FAQ.
+- [Homepage](https://composecraft.zeospec.com/): Overview, workflow guide, and FAQ.
+- [Privacy Policy](https://composecraft.zeospec.com/privacy-policy.html): Data handling and Chrome permissions breakdown.

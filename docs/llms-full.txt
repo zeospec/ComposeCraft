@@ -1,0 +1,50 @@
+# ComposeCraft: Product and Technical Reference
+
+> ComposeCraft is a free, local-only Chrome browser extension (Manifest V3) by Arun Teja Godavarthi (ZeoSpec) that turns raw HTML email templates into formatted messages in Gmail, Outlook on the web, Desktop Outlook, and Apple Mail.
+
+- Canonical URL: https://composecraft.zeospec.com/
+- Chrome Web Store: https://chromewebstore.google.com/detail/composecraft/fchhdciioadhdnmifmcidpinlknbghii
+- GitHub: https://github.com/zeospec/ComposeCraft
+- Privacy Policy: https://composecraft.zeospec.com/privacy-policy.html
+- Creator: Arun Teja Godavarthi (ZeoSpec), https://zeospec.com
+- Support: https://buymeacoffee.com/zeospec
+- Version: 1.1.0
+
+---
+
+## Problem Solved
+Pasting HTML source code directly into Gmail or Outlook inserts literal `<table ...>` tags as plain text instead of rendered formatting. Using browser DevTools ("Edit as HTML") is tedious, breaks on full HTML documents with `<head><style>` tags, and does not work for Desktop Outlook. ComposeCraft handles both workflows in a small popup without sending any data to external servers.
+
+## How ComposeCraft Works
+1. **Load or paste HTML:** Choose an `.html`/`.htm` file via the file picker, drag and drop a file onto the popup, or paste HTML email source.
+2. **Insert or copy:**
+   - **Insert into Compose** checks accessible frames on the active tab, picks the main visible compose editor (using Outlook Web, Gmail `g_editable="true"`, `role="textbox"`, and `contenteditable="true"` selector tiers), normalizes full HTML documents (`<head>` `<style>` blocks + `<body>` attributes), and inserts rendered HTML via `document.execCommand("insertHTML", ...)`.
+   - **Copy to Clipboard** generates a plain-text fallback (`stripTags` removing `style`, `script`, `noscript`, and `title`) and writes both `text/html` and `text/plain` blobs via `navigator.clipboard.write([new ClipboardItem(...)])` so users can paste with `Ctrl+V` (Windows/Linux) or `⌘V` (macOS).
+3. **Optional replace mode:** Toggle **Replace existing compose content** to overwrite the current draft body instead of inserting at the cursor.
+
+## Permissions and Privacy Architecture
+ComposeCraft uses **no backend servers, no analytics, no remote code, and no `chrome.storage` persistence**:
+- `activeTab`: grants temporary access to the active tab only when the user clicks Insert into Compose.
+- `scripting`: executes frame probing and HTML insertion inside the active tab's compose frame.
+- `clipboardWrite`: writes `text/html` and `text/plain` blobs to the system clipboard on user click.
+- `host_permissions` (`*://outlook.office.com/*`, `*://outlook.office365.com/*`, `*://outlook.live.com/*`, `*://mail.google.com/*`): scopes direct insertion to major webmail domains.
+
+## Frequently Asked Questions
+
+### How do I insert an HTML email into Gmail without it showing raw code?
+Open a compose window in Gmail, click the ComposeCraft icon, load your `.html` file or paste the HTML source, and click **Insert into Compose**. ComposeCraft inserts the rendered HTML into Gmail's message box instead of pasting raw tags as text.
+
+### How do I paste an HTML email template into Desktop Outlook?
+Load or paste your HTML in ComposeCraft and click **Copy to Clipboard**. It writes both rich `text/html` and a plain-text fallback to your clipboard so you can click inside Desktop Outlook's compose area and press `Ctrl+V` on Windows or `⌘V` on Mac.
+
+### Does ComposeCraft keep `<style>` tags and `<body>` background colors?
+Yes. Starting in v1.1.0, when you insert a full HTML document into a webmail editor, ComposeCraft extracts `<style>` blocks from `<head>` and moves `<body>` inline styles, `bgcolor`, `text`, and `dir` attributes onto a wrapper `<div>` so the layout stays intact.
+
+### Is ComposeCraft private? Does it upload my email templates?
+Yes, ComposeCraft runs 100% locally and collects no user data. There are no accounts, no analytics, no remote scripts, and no servers. Your HTML stays in your browser and only goes to your clipboard or the open compose tab when you click a button.
+
+### What is the difference between Insert into Compose and Copy to Clipboard?
+**Insert into Compose** puts rendered HTML straight into the active browser tab's compose box (for Gmail and Outlook on the web). **Copy to Clipboard** writes formatted HTML to your system clipboard so you can paste into desktop mail apps like Desktop Outlook or Apple Mail.
+
+### Does ComposeCraft work on both macOS and Windows?
+Yes. ComposeCraft works in Chrome on macOS, Windows, and Linux, and shows `⌘V` paste hints on macOS and `Ctrl+V` on Windows and Linux.

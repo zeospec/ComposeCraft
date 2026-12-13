@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <title>ComposeCraft</title>
@@ -17,7 +17,7 @@
   <section class="step">
     <div class="step-label"><span class="step-num">1</span>Select an HTML file</div>
     <div class="file-row">
-      <label class="file-btn" for="fileInput">Choose File</label>
+      <label class="file-btn" for="fileInput" tabindex="0">Choose File</label>
       <input type="file" id="fileInput" accept=".html,.htm,text/html" hidden />
       <span id="fileName" class="file-name">No file selected</span>
     </div>
@@ -26,8 +26,19 @@
   <div class="divider"><span>OR</span></div>
 
   <section class="step">
-    <div class="step-label"><span class="step-num">2</span>Paste your HTML code</div>
-    <textarea id="htmlInput" rows="9" placeholder="Paste the full HTML source of your email here..."></textarea>
+    <div class="step-header">
+      <label class="step-label" for="htmlInput"><span class="step-num">2</span>Paste your HTML code</label>
+      <button type="button" id="clearBtn" class="text-btn" title="Clear HTML" hidden>Clear</button>
+    </div>
+
+    <div id="dropZone" class="editor-wrap">
+      <textarea
+        id="htmlInput"
+        rows="9"
+        placeholder="Paste the full HTML source of your email here, or drop an .html file..."
+      ></textarea>
+      <div class="drop-overlay" aria-hidden="true">Drop HTML file to load</div>
+    </div>
   </section>
 
   <label class="switch-row">
@@ -39,20 +50,32 @@
   </label>
 
   <div class="button-row">
-    <button id="copyBtn" class="btn secondary">
+    <button type="button" id="copyBtn" class="btn secondary">
       <span class="btn-icon" aria-hidden="true">⧉</span> Copy to Clipboard
     </button>
-    <button id="insertBtn" class="btn primary">
+    <button type="button" id="insertBtn" class="btn primary">
       <span class="btn-icon" aria-hidden="true">⏎</span> Insert into Compose
     </button>
   </div>
 
-  <div id="status" class="status" hidden></div>
+  <div id="status" class="status" role="status" aria-live="polite" hidden></div>
 
   <div class="hint-card">
-    <p><span class="hint-icon" aria-hidden="true">ⓘ</span><span><strong>Desktop Outlook:</strong> Copy to Clipboard, then click the compose body and press Ctrl+V.</span></p>
+    <p><span class="hint-icon" aria-hidden="true">ⓘ</span><span><strong>Desktop Outlook:</strong> Copy to Clipboard, then click the compose body and press <kbd id="pasteShortcut">Ctrl+V</kbd>.</span></p>
     <p><span class="hint-icon" aria-hidden="true">ⓘ</span><span><strong>Outlook Web / Gmail:</strong> open compose in that tab, then click Insert into Compose.</span></p>
   </div>
+
+  <footer class="support-footer">
+    <a
+      class="coffee-link"
+      href="https://buymeacoffee.com/zeospec"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <span class="coffee-icon" aria-hidden="true">☕</span>
+      <span>Enjoying ComposeCraft? <strong>Buy me a coffee</strong></span>
+    </a>
+  </footer>
 
   <script src="popup.js"></script>
 </body>

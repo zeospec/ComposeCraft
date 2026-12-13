@@ -1,4 +1,4 @@
-ComposeCraft — Privacy Policy
+ComposeCraft Privacy Policy
 Last updated: October 20, 2026
 
 ComposeCraft (“the Extension”) is a Chrome browser extension that helps you load or paste HTML email source and insert or copy that content into an email compose window. This Privacy Policy explains what information the Extension handles and how.
@@ -20,10 +20,10 @@ ComposeCraft does not collect names, email addresses, account credentials, brows
 
 4. Permissions
 ComposeCraft requests the following Chrome permissions, used only for the features described:
-• activeTab — access the current tab when you click Insert
-• scripting — insert HTML into the compose editor on that tab
-• clipboardWrite — copy HTML to the clipboard for pasting into desktop mail apps
-• Host access to Outlook on the web and Gmail — support direct insert on those sites
+• activeTab: access the current tab when you click Insert
+• scripting: insert HTML into the compose editor on that tab
+• clipboardWrite: copy HTML to the clipboard for pasting into desktop mail apps
+• Host access to Outlook on the web and Gmail: support direct insert on those sites
 
 5. Children
 The Extension is not directed to children under 13, and we do not knowingly collect personal information from children.

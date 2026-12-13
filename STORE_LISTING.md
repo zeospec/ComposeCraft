@@ -4,10 +4,10 @@ Paste these into the [Chrome Web Store Developer Dashboard](https://chrome.googl
 
 ## Privacy policy URL (required)
 
-After you enable GitHub Pages (see `PUBLISH.md`):
+After enabling GitHub Pages + custom domain (see `PUBLISH.md`):
 
 ```
-https://zeospec.github.io/ComposeCraft/privacy-policy.html
+https://composecraft.zeospec.com/privacy-policy.html
 ```
 
 Until Pages is live, you can also paste the contents of `docs/privacy-policy.html` into a **public** Google Doc and use that share link instead.
@@ -48,7 +48,7 @@ Lets a user load or paste HTML email source and insert the rendered content into
 
 - **activeTab**: Needed to insert the loaded HTML into the compose editor of the tab the user is currently viewing, only when the user clicks “Insert into Compose.”
 - **scripting**: Needed to run the insertion code in the active tab’s page context so it can find the compose editor and call `insertHTML`.
-- **clipboardWrite**: Needed for the “Copy HTML to Clipboard” button, which writes the HTML (and a plain-text fallback) to the system clipboard so it can be pasted into desktop mail clients that a browser extension can’t reach directly.
+- **clipboardWrite**: Needed for the “Copy to Clipboard” button, which writes the HTML (and a plain-text fallback) to the system clipboard so it can be pasted into desktop mail clients that a browser extension can’t reach directly.
 - **host_permissions** (`outlook.office.com`, `outlook.office365.com`, `outlook.live.com`, `mail.google.com`): Scopes the direct-insert feature to the specific webmail domains whose compose editors this extension knows how to target.
 
 ## Privacy practices tab
@@ -70,5 +70,5 @@ Lets a user load or paste HTML email source and insert the rendered content into
 ## Package to upload
 
 ```
-release/ComposeCraft-1.0.0.zip
+release/ComposeCraft-1.1.0.zip
 ```

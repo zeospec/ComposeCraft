@@ -9,6 +9,9 @@
   --ok-bg: #eaf7ea;
   --err: #b1030d;
   --err-bg: #fdecec;
+  --coffee-bg: #fff9e6;
+  --coffee-border: #f3dc93;
+  --coffee-ink: #5c4300;
 }
 
 * {
@@ -18,7 +21,7 @@
 body {
   width: 380px;
   margin: 0;
-  padding: 18px 20px 16px;
+  padding: 18px 20px 14px;
   font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
   font-size: 13px;
   color: var(--ink);
@@ -29,7 +32,7 @@ body {
   display: flex;
   align-items: center;
   gap: 12px;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .app-icon {
@@ -55,7 +58,15 @@ h1 {
 }
 
 .step {
-  margin-bottom: 14px;
+  margin-bottom: 12px;
+}
+
+.step-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
 }
 
 .step-label {
@@ -66,6 +77,10 @@ h1 {
   font-size: 12.5px;
   margin-bottom: 8px;
   color: var(--ink);
+}
+
+.step-header .step-label {
+  margin-bottom: 0;
 }
 
 .step-num {
@@ -80,6 +95,22 @@ h1 {
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.text-btn {
+  border: none;
+  background: transparent;
+  color: var(--ink-soft);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.text-btn:hover {
+  color: var(--err);
+  background: var(--err-bg);
 }
 
 .file-row {
@@ -106,6 +137,14 @@ h1 {
   border-color: #d3d6da;
 }
 
+.file-btn:focus-visible,
+.text-btn:focus-visible,
+.btn:focus-visible,
+.coffee-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 .file-name {
   font-size: 11.5px;
   color: var(--ink-soft);
@@ -122,7 +161,7 @@ h1 {
   font-size: 10.5px;
   font-weight: 600;
   letter-spacing: 0.4px;
-  margin: 4px 0 14px;
+  margin: 4px 0 12px;
 }
 
 .divider::before,
@@ -137,8 +176,14 @@ h1 {
   padding: 0 10px;
 }
 
+.editor-wrap {
+  position: relative;
+}
+
 textarea {
+  display: block;
   width: 100%;
+  min-height: 142px;
   border: 1px solid var(--border);
   border-radius: 8px;
   padding: 10px 12px;
@@ -160,11 +205,30 @@ textarea::placeholder {
   color: #a7abb1;
 }
 
+.drop-overlay {
+  display: none;
+  position: absolute;
+  inset: 0;
+  border: 2px dashed var(--accent);
+  border-radius: 8px;
+  background: rgba(234, 243, 252, 0.92);
+  color: var(--accent-dark);
+  font-size: 12.5px;
+  font-weight: 600;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.editor-wrap.drag-over .drop-overlay {
+  display: flex;
+}
+
 .switch-row {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin: 6px 0 16px;
+  margin: 4px 0 14px;
   font-size: 12px;
   color: var(--ink);
   cursor: pointer;
@@ -208,6 +272,11 @@ textarea::placeholder {
 
 .switch input:checked + .slider {
   background: var(--accent);
+}
+
+.switch input:focus-visible + .slider {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .switch input:checked + .slider::before {
@@ -316,4 +385,43 @@ textarea::placeholder {
 .hint-icon {
   flex: 0 0 auto;
   color: var(--accent);
+}
+
+kbd {
+  font-family: inherit;
+  font-weight: 600;
+}
+
+.support-footer {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: center;
+}
+
+.coffee-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  padding: 7px 12px;
+  border-radius: 7px;
+  background: var(--coffee-bg);
+  border: 1px solid var(--coffee-border);
+  color: var(--coffee-ink);
+  font-size: 11.5px;
+  text-decoration: none;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.coffee-link:hover {
+  background: #fff2cc;
+  border-color: #ebd07a;
+}
+
+.coffee-icon {
+  font-size: 13px;
+  line-height: 1;
 }

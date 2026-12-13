@@ -2,19 +2,22 @@
 
 Follow these steps in order.
 
-## 1. Make the privacy policy public (GitHub Pages)
+## 1. Make the site & privacy policy public (GitHub Pages + custom domain)
 
-The store requires a **public HTTPS URL**. This repo already includes `docs/privacy-policy.html`.
+The store requires a **public HTTPS URL**. This repo includes the full site in `docs/` (`docs/index.html`, `docs/privacy-policy.html`, and `docs/CNAME` for `composecraft.zeospec.com`).
 
-1. Push this repo to GitHub (if not already): `origin` → `https://github.com/zeospec/ComposeCraft.git`
-2. On GitHub: **Settings → Pages**
-3. Under **Build and deployment**:
+1. Push this repo to GitHub: `origin` → `https://github.com/zeospec/ComposeCraft.git`
+2. In your DNS provider for `zeospec.com`, add a `CNAME` record:
+   - Name / Host: `composecraft`
+   - Target / Value: `zeospec.github.io`
+3. On GitHub: **Settings → Pages**
    - Source: **Deploy from a branch**
    - Branch: `main` → folder **`/docs`**
-   - Save
-4. Wait 1–2 minutes, then open:
+   - Custom domain: `composecraft.zeospec.com` (and enable **Enforce HTTPS** once DNS verifies)
+4. Verify live URLs:
 
-   **https://zeospec.github.io/ComposeCraft/privacy-policy.html**
+   - **https://composecraft.zeospec.com/**
+   - **https://composecraft.zeospec.com/privacy-policy.html**
 
 ### Alternative: Google Doc
 
@@ -32,7 +35,7 @@ The store requires a **public HTTPS URL**. This repo already includes `docs/priv
 ## 3. Upload the package
 
 1. Dashboard → **New item**
-2. Upload: `release/ComposeCraft-1.0.0.zip`
+2. Upload: `release/ComposeCraft-1.1.0.zip`
 3. Confirm the package validates (manifest at ZIP root)
 
 ## 4. Fill the Store listing tab
