@@ -1,24 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ComposeCraft: Insert HTML Emails Into Gmail and Outlook</title>
-  <meta
-    name="description"
-    content="ComposeCraft is a free Chrome extension that inserts HTML email templates directly into Gmail and Outlook on the web, or copies rich HTML to your clipboard for Desktop Outlook."
-  />
-  <meta
-    name="keywords"
-    content="insert HTML email Gmail, paste HTML email Outlook, HTML email Chrome extension, send HTML email template Outlook, ComposeCraft, ZeoSpec"
-  />
+  <title>ComposeCraft: Send HTML Emails in Gmail and Outlook</title>
+  <meta name="description"
+    content="ComposeCraft is a free Chrome extension that lets you drop HTML email templates straight into Gmail, Outlook on the web, or Desktop Outlook without your design turning into plain text." />
+  <meta name="keywords"
+    content="insert HTML email Gmail, paste HTML email Outlook, send HTML newsletter Gmail, HTML email template Chrome extension, ComposeCraft, ZeoSpec" />
   <meta name="author" content="Arun Teja Godavarthi (ZeoSpec)" />
-  <meta
-    name="robots"
-    content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
-  />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://composecraft.zeospec.com/" />
-  <link rel="alternate" type="text/plain" title="ComposeCraft LLM Summary" href="https://composecraft.zeospec.com/llms.txt" />
+  <link rel="alternate" type="text/plain" title="ComposeCraft Product Overview"
+    href="https://composecraft.zeospec.com/llms.txt" />
 
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
@@ -28,23 +23,19 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="ComposeCraft" />
   <meta property="og:url" content="https://composecraft.zeospec.com/" />
-  <meta property="og:title" content="ComposeCraft: Insert HTML Emails Into Gmail and Outlook" />
-  <meta
-    property="og:description"
-    content="Load an HTML file or paste code, then insert it directly into Gmail or Outlook on the web, or copy formatted HTML for Desktop Outlook. Free and completely local."
-  />
+  <meta property="og:title" content="ComposeCraft: Send HTML Emails in Gmail and Outlook" />
+  <meta property="og:description"
+    content="Load an HTML email file or paste your template code, then insert it straight into Gmail or Outlook Web, or copy it for Desktop Outlook. Free and private." />
   <meta property="og:image" content="https://composecraft.zeospec.com/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="ComposeCraft Chrome extension popup inserting an HTML email template" />
+  <meta property="og:image:alt" content="ComposeCraft Chrome extension inserting an HTML email template" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="ComposeCraft: Insert HTML Emails Into Gmail and Outlook" />
-  <meta
-    name="twitter:description"
-    content="Paste rendered HTML emails into Gmail, Outlook Web, and Desktop Outlook without raw tags showing up as plain text. Free, local Chrome extension."
-  />
+  <meta name="twitter:title" content="ComposeCraft: Send HTML Emails in Gmail and Outlook" />
+  <meta name="twitter:description"
+    content="Send formatted HTML emails and newsletters from Gmail, Outlook Web, and Desktop Outlook without raw code showing up in your message." />
   <meta name="twitter:image" content="https://composecraft.zeospec.com/assets/og-image.png" />
 
   <link rel="stylesheet" href="styles.css" />
@@ -59,7 +50,7 @@
           "@id": "https://composecraft.zeospec.com/#website",
           "url": "https://composecraft.zeospec.com/",
           "name": "ComposeCraft",
-          "description": "Official site for ComposeCraft, a free Chrome extension for inserting HTML email templates into Gmail and Outlook.",
+          "description": "Official website for ComposeCraft, a free Chrome extension for sending formatted HTML email templates in Gmail and Outlook.",
           "publisher": { "@id": "https://composecraft.zeospec.com/#creator" }
         },
         {
@@ -77,7 +68,7 @@
           "@type": "SoftwareApplication",
           "@id": "https://composecraft.zeospec.com/#app",
           "name": "ComposeCraft",
-          "description": "Chrome extension that lets you load or paste HTML email code and insert rendered markup into Gmail or Outlook on the web, or copy rich HTML to the clipboard for desktop email apps.",
+          "description": "Free Chrome extension that lets you load or paste HTML email templates and drop the formatted email straight into Gmail, Outlook on the web, or Desktop Outlook.",
           "url": "https://composecraft.zeospec.com/",
           "installUrl": "https://chromewebstore.google.com/detail/composecraft/fchhdciioadhdnmifmcidpinlknbghii",
           "downloadUrl": "https://chromewebstore.google.com/detail/composecraft/fchhdciioadhdnmifmcidpinlknbghii",
@@ -95,18 +86,18 @@
           "image": "https://composecraft.zeospec.com/assets/og-image.png",
           "screenshot": "https://composecraft.zeospec.com/assets/screenshot-gmail.png",
           "featureList": [
-            "Load HTML email files from disk or drag-and-drop them into the popup",
-            "Insert rendered HTML directly into Gmail and Outlook on the web",
-            "Copy formatted text/html and plain-text fallback to the clipboard for Desktop Outlook and Apple Mail",
-            "Keep head style tags and body attributes when inserting full HTML documents",
-            "Replace existing draft content or insert at the current cursor position",
-            "Runs locally in the browser with no data collection"
+            "Load HTML email templates from your computer or drag and drop them into the popup",
+            "Insert formatted HTML emails directly into Gmail and Outlook on the web",
+            "Copy formatted emails to your clipboard for Desktop Outlook, Apple Mail, and Thunderbird",
+            "Keep template colors, fonts, backgrounds, and styles intact",
+            "Insert alongside your existing signature or replace the whole draft in one click",
+            "Runs privately on your computer with no sign-up and no data collection"
           ]
         },
         {
           "@type": "HowTo",
-          "name": "How to insert an HTML email into Gmail or Outlook with ComposeCraft",
-          "description": "Use ComposeCraft to drop an HTML email template into Gmail, Outlook on the web, or Desktop Outlook in three steps.",
+          "name": "How to send an HTML email in Gmail or Outlook with ComposeCraft",
+          "description": "Drop a formatted HTML email template into Gmail, Outlook on the web, or Desktop Outlook in three steps.",
           "totalTime": "PT30S",
           "tool": [
             { "@type": "HowToTool", "name": "ComposeCraft Chrome Extension" }
@@ -115,20 +106,20 @@
             {
               "@type": "HowToStep",
               "position": 1,
-              "name": "Load or paste your HTML",
-              "text": "Open ComposeCraft from the Chrome toolbar, pick or drop an .html file, or paste your HTML source into the text box."
+              "name": "Add your HTML email",
+              "text": "Open ComposeCraft from your Chrome toolbar, choose or drag and drop an .html file, or paste your email template code."
             },
             {
               "@type": "HowToStep",
               "position": 2,
-              "name": "Insert or copy to clipboard",
-              "text": "Click Insert into Compose while a Gmail or Outlook Web compose window is open, or click Copy to Clipboard and paste with Ctrl+V (Cmd+V on Mac) into Desktop Outlook."
+              "name": "Insert or copy your formatted email",
+              "text": "Click Insert into Compose while a Gmail or Outlook Web message is open, or click Copy to Clipboard and paste with Ctrl+V (Cmd+V on Mac) into Desktop Outlook."
             },
             {
               "@type": "HowToStep",
               "position": 3,
-              "name": "Check the draft and send",
-              "text": "Review how the email renders inside your compose window and send it. Turn on Replace existing compose content if you want to clear out an existing draft or signature first."
+              "name": "Preview in your draft and send",
+              "text": "Check how your email looks inside your compose window and hit Send. Turn on Replace existing compose content whenever you want to clear out an older draft or signature first."
             }
           ]
         },
@@ -137,50 +128,50 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "How do I insert an HTML email into Gmail without it showing raw code?",
+              "name": "How do I send an HTML email in Gmail without raw code showing up?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Open a compose window in Gmail, click the ComposeCraft icon, load your .html file or paste the HTML source, and click Insert into Compose. ComposeCraft inserts the rendered HTML into Gmail's message box instead of pasting raw tags as text."
+                "text": "Open a new message in Gmail, click the ComposeCraft icon in Chrome, load your .html file or paste your template code, and click Insert into Compose. ComposeCraft drops the formatted email right into your message box instead of pasting raw code."
               }
             },
             {
               "@type": "Question",
-              "name": "How do I paste an HTML email template into Desktop Outlook?",
+              "name": "How do I paste an HTML newsletter into Desktop Outlook?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Load or paste your HTML in ComposeCraft and click Copy to Clipboard. It writes both rich text/html and a plain-text fallback to your clipboard so you can click inside Desktop Outlook's compose area and press Ctrl+V on Windows or Cmd+V on Mac."
+                "text": "Load or paste your HTML template in ComposeCraft and click Copy to Clipboard. Then click inside your Desktop Outlook message body and press Ctrl+V on Windows or Cmd+V on Mac. Your email pastes with its formatting intact."
               }
             },
             {
               "@type": "Question",
-              "name": "Does ComposeCraft keep style tags and body background colors?",
+              "name": "Will my email colors, backgrounds, and styles stay intact?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Starting in v1.1.0, when you insert a full HTML document into a webmail editor, ComposeCraft extracts style blocks from head and moves body styles, bgcolor, text color, and dir attributes onto a wrapper div so the layout stays intact."
+                "text": "Yes. ComposeCraft carries over your template's embedded styles, background colors, text colors, and layout formatting so your email looks the way it was designed."
               }
             },
             {
               "@type": "Question",
-              "name": "Is ComposeCraft private? Does it upload my email templates?",
+              "name": "Is ComposeCraft safe and private? Does it upload my emails?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, ComposeCraft runs 100% locally and collects no user data. There are no accounts, no analytics, no remote scripts, and no servers. Your HTML stays in your browser and only goes to your clipboard or the open compose tab when you click a button."
+                "text": "Yes, ComposeCraft is completely private. There are no accounts, no tracking, and no servers. Everything stays inside your browser on your computer and is only copied to your clipboard or placed into your open draft when you click a button."
               }
             },
             {
               "@type": "Question",
-              "name": "What is the difference between Insert into Compose and Copy to Clipboard?",
+              "name": "When should I use Insert into Compose vs. Copy to Clipboard?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Insert into Compose puts rendered HTML straight into the active browser tab's compose box (for Gmail and Outlook on the web). Copy to Clipboard writes formatted HTML to your system clipboard so you can paste into desktop mail apps like Desktop Outlook or Apple Mail."
+                "text": "Use Insert into Compose when you are writing an email in a Chrome tab (such as Gmail or Outlook on the web). Use Copy to Clipboard when you want to paste your formatted email into a desktop app like Desktop Outlook or Apple Mail."
               }
             },
             {
               "@type": "Question",
-              "name": "Does ComposeCraft work on both macOS and Windows?",
+              "name": "Does ComposeCraft work on both Mac and Windows?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. ComposeCraft works in Chrome on macOS, Windows, and Linux, and shows Cmd+V paste hints on macOS and Ctrl+V on Windows and Linux."
+                "text": "Yes. ComposeCraft works anywhere Google Chrome runs, including macOS, Windows, and Linux, and automatically shows Cmd+V instructions on Mac and Ctrl+V on Windows."
               }
             }
           ]
@@ -200,6 +191,7 @@
     }
   </script>
 </head>
+
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
@@ -215,12 +207,8 @@
         <a href="#comparison">Comparison</a>
         <a href="#faq">FAQ</a>
         <a href="privacy-policy.html">Privacy</a>
-        <a
-          class="nav-cta"
-          href="https://chromewebstore.google.com/detail/composecraft/fchhdciioadhdnmifmcidpinlknbghii"
-          target="_blank"
-          rel="noopener noreferrer"
-        >Add to Chrome</a>
+        <a class="nav-cta" href="https://chromewebstore.google.com/detail/composecraft/fchhdciioadhdnmifmcidpinlknbghii"
+          target="_blank" rel="noopener noreferrer">Add to Chrome</a>
       </nav>
     </div>
   </header>
@@ -230,35 +218,24 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow">Free Chrome Extension &bull; v1.1.1 &bull; 100% Local</span>
-          <h1>Insert HTML Emails Into Gmail and Outlook as Rendered Markup</h1>
+          <h1>Send Beautiful HTML Emails in Gmail and Outlook</h1>
           <p class="hero-lead">
-            Pasting HTML source directly into an email compose window usually prints raw tags as plain text. With ComposeCraft, you pick an <code>.html</code> file or paste your markup, then insert it straight into <strong>Gmail</strong> or <strong>Outlook on the web</strong>, or copy rich HTML to your clipboard for <strong>Desktop Outlook</strong>.
+            Tired of pasting HTML email code only to watch it turn into messy plain text? With ComposeCraft, drop in any
+            <code>.html</code> template or paste your code, then insert the finished email straight into
+            <strong>Gmail</strong>, <strong>Outlook on the web</strong>, or <strong>Desktop Outlook</strong>.
           </p>
           <div class="hero-actions">
-            <a
-              class="btn btn-primary"
+            <a class="btn btn-primary"
               href="https://chromewebstore.google.com/detail/composecraft/fchhdciioadhdnmifmcidpinlknbghii"
-              target="_blank"
-              rel="noopener noreferrer"
-            >Add to Chrome (Free)</a>
-            <a
-              class="btn btn-secondary"
-              href="https://github.com/zeospec/ComposeCraft"
-              target="_blank"
-              rel="noopener noreferrer"
-            >Source on GitHub</a>
-            <a
-              class="btn btn-coffee"
-              href="https://buymeacoffee.com/zeospec"
-              target="_blank"
-              rel="noopener noreferrer"
-            >☕ Buy me a coffee</a>
+              target="_blank" rel="noopener noreferrer">Add to Chrome (Free)</a>
+            <a class="btn btn-secondary" href="#how-it-works">See How It Works</a>
+            <a class="btn btn-coffee" href="https://buymeacoffee.com/zeospec" target="_blank"
+              rel="noopener noreferrer">☕ Buy me a coffee</a>
           </div>
           <ul class="hero-trust">
-            <li>No account required</li>
-            <li>No tracking or uploads</li>
-            <li>Works offline</li>
+            <li>Free forever</li>
+            <li>No sign-up or account</li>
+            <li>100% private on your device</li>
           </ul>
         </div>
 
@@ -294,94 +271,108 @@
       </div>
     </section>
 
-    <!-- Direct Answer / Entity Definition (AEO + GEO) -->
+    <!-- Direct Answer / Summary -->
     <section class="section">
       <div class="container">
         <div class="answer-box">
           <h2>What is ComposeCraft?</h2>
           <p>
-            <strong>ComposeCraft</strong> is a small Manifest V3 Chrome extension by <a href="https://zeospec.com" target="_blank" rel="noopener noreferrer">ZeoSpec</a> that turns raw HTML email code into a formatted message inside your compose window. Everything runs inside your browser, so your templates, drafts, and files never leave your computer.
+            <strong>ComposeCraft</strong> is a lightweight Chrome extension that turns any HTML email template into a
+            ready-to-send message inside Gmail or Outlook. Everything stays right in your browser, so your campaigns,
+            newsletters, and drafts never touch a third-party server.
           </p>
           <div class="spec-grid">
             <div class="spec-item">
-              <span class="spec-label">Webmail Support</span>
+              <span class="spec-label">Webmail</span>
               <span class="spec-value">Gmail &amp; Outlook Web</span>
             </div>
             <div class="spec-item">
-              <span class="spec-label">Desktop Support</span>
+              <span class="spec-label">Desktop Apps</span>
               <span class="spec-value">Outlook &amp; Apple Mail</span>
             </div>
             <div class="spec-item">
-              <span class="spec-label">Processing</span>
-              <span class="spec-value">100% Local in Browser</span>
+              <span class="spec-label">Privacy</span>
+              <span class="spec-value">No Accounts or Uploads</span>
             </div>
             <div class="spec-item">
-              <span class="spec-label">Price &amp; Access</span>
-              <span class="spec-value">Free, No Sign-Up</span>
+              <span class="spec-label">Price</span>
+              <span class="spec-value">100% Free</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- How It Works (matches HowTo JSON-LD) -->
+    <!-- How It Works -->
     <section id="how-it-works" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <h2>How to Insert an HTML Email in 3 Steps</h2>
-          <p>Skip manual DevTools edits and broken copy-paste attempts. Here is the whole workflow.</p>
+          <h2>From HTML Template to Ready Email in 3 Simple Steps</h2>
+          <p>No complicated setup or browser tricks. Go from a saved template file to a finished email draft in seconds.
+          </p>
         </div>
         <ol class="steps-list">
           <li class="step-card">
             <span class="step-badge">1</span>
-            <h3>Load or paste your HTML</h3>
-            <p>Click <strong>Choose File</strong> or drag and drop an <code>.html</code> or <code>.htm</code> file onto the popup, or paste your HTML code into the text box.</p>
+            <h3>Add your HTML email</h3>
+            <p>Click <strong>Choose File</strong> or drag and drop any <code>.html</code> file onto the popup, or simply
+              paste your email template code.</p>
           </li>
           <li class="step-card">
             <span class="step-badge">2</span>
-            <h3>Insert or copy rich HTML</h3>
-            <p>Click <strong>Insert into Compose</strong> when a Gmail or Outlook Web draft is open, or click <strong>Copy to Clipboard</strong> and paste with <code>Ctrl+V</code> / <code>⌘V</code> into Desktop Outlook.</p>
+            <h3>Insert or copy to clipboard</h3>
+            <p>Click <strong>Insert into Compose</strong> when a Gmail or Outlook Web message is open, or click
+              <strong>Copy to Clipboard</strong> and paste into Desktop Outlook.
+            </p>
           </li>
           <li class="step-card">
             <span class="step-badge">3</span>
-            <h3>Check the draft and send</h3>
-            <p>Look over the rendered email inside your compose window and send it as usual. Use <strong>Replace existing compose content</strong> if you want to overwrite what is already in the draft.</p>
+            <h3>Review and send</h3>
+            <p>Check your finished email right inside the compose window and send as usual. Flip on <strong>Replace
+                existing compose content</strong> if you want to clear out an older draft first.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- Features & Technical Capabilities -->
+    <!-- Features -->
     <section id="features" class="section">
       <div class="container">
         <div class="section-head">
-          <h2>Built Around Real Email Markup and Editors</h2>
-          <p>Small details that prevent broken layouts when moving HTML into webmail and desktop clients.</p>
+          <h2>Why People Love Using ComposeCraft</h2>
+          <p>Designed to keep your newsletters, announcements, and client emails looking sharp without the usual
+            headaches.</p>
         </div>
         <div class="cards-3">
           <article class="card">
-            <h3>Keeps Full-Document Styles</h3>
-            <p>Browser editors normally strip <code>&lt;head&gt;</code> and <code>&lt;body&gt;</code> tags during HTML insertion. ComposeCraft pulls out <code>&lt;style&gt;</code> blocks and moves <code>&lt;body&gt;</code> inline styles, <code>bgcolor</code>, <code>text</code>, and <code>dir</code> attributes onto a wrapper <code>&lt;div&gt;</code>.</p>
+            <h3>Keeps Colors &amp; Layouts Intact</h3>
+            <p>Your template's background colors, fonts, spacing, and embedded styles carry over cleanly instead of
+              getting stripped away when you paste.</p>
           </article>
           <article class="card">
-            <h3>Finds the Right Compose Box</h3>
-            <p>Checks across frames and localized Gmail or Outlook labels, picking the main visible message editor rather than search bars or signature inputs.</p>
+            <h3>Finds Your Draft Automatically</h3>
+            <p>Open any compose window in Gmail or Outlook on the web, in any language, and ComposeCraft drops your
+              template right into the message body.</p>
           </article>
           <article class="card">
-            <h3>Clean Clipboard Fallback</h3>
-            <p><strong>Copy to Clipboard</strong> writes both <code>text/html</code> and a clean <code>text/plain</code> fallback (stripping CSS and script text) via <code>ClipboardItem</code> for Desktop Outlook and Apple Mail.</p>
+            <h3>Works With Desktop Mail Too</h3>
+            <p>Use <strong>Copy to Clipboard</strong> to paste fully formatted emails into Desktop Outlook, Apple Mail,
+              Thunderbird, or any desktop mail app.</p>
           </article>
           <article class="card">
-            <h3>Drag-and-Drop File Support</h3>
-            <p>Drop exported HTML files from your editor or email builder straight onto the popup, or use the keyboard-accessible file picker.</p>
+            <h3>Drag-and-Drop Friendly</h3>
+            <p>Export a template from Figma, Mailchimp, Stripo, or your favorite builder and drop the file straight into
+              ComposeCraft.</p>
           </article>
           <article class="card">
-            <h3>Append or Replace</h3>
-            <p>Insert at your current cursor position to keep an existing signature, or turn on <strong>Replace existing compose content</strong> to clear and replace the draft body.</p>
+            <h3>Keep or Replace Signatures</h3>
+            <p>Insert right where your cursor is to keep your email signature, or switch on <strong>Replace existing
+                compose content</strong> for a clean slate.</p>
           </article>
           <article class="card">
-            <h3>Only Needed Permissions</h3>
-            <p>Uses <code>activeTab</code>, <code>scripting</code>, and <code>clipboardWrite</code> only when you click a button. No analytics, no remote code, and no saved template history.</p>
+            <h3>Private by Design</h3>
+            <p>No sign-ups, no subscriptions, and no tracking. Your email templates stay strictly on your computer and
+              only run when you click a button.</p>
           </article>
         </div>
       </div>
@@ -391,51 +382,47 @@
     <section class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <h2>ComposeCraft Inside Gmail</h2>
-          <p>Your HTML template renders directly in the compose area without manual HTML inspection.</p>
+          <h2>See It in Action Inside Gmail</h2>
+          <p>One click turns your HTML template into a clean, ready-to-send email right inside your draft.</p>
         </div>
         <figure class="showcase-figure">
-          <img
-            src="assets/screenshot-gmail.png"
-            alt="ComposeCraft Chrome extension inserting a styled Spring sale HTML email template directly into a Gmail New Message compose window"
-            width="1280"
-            height="800"
-            loading="lazy"
-          />
-          <figcaption>Inserting an HTML email template directly into Gmail from the ComposeCraft popup.</figcaption>
+          <img src="assets/screenshot-gmail.png"
+            alt="ComposeCraft inserting a styled newsletter email template directly into a Gmail compose window"
+            width="1280" height="800" loading="lazy" />
+          <figcaption>Inserting a formatted campaign email straight into Gmail with ComposeCraft.</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- Comparison Matrix (GEO / AEO) -->
+    <!-- Comparison Matrix -->
     <section id="comparison" class="section">
       <div class="container">
         <div class="section-head">
-          <h2>ComposeCraft Compared to Manual Methods</h2>
-          <p>How direct insertion and rich clipboard copy compare against pasting raw code or editing the page DOM in DevTools.</p>
+          <h2>ComposeCraft vs. Manual Workarounds</h2>
+          <p>Why marketing teams, founders, and designers switch from pasting raw code or inspecting browser pages.</p>
         </div>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
-                <th>Feature</th>
+                <th>What Matters</th>
                 <th>ComposeCraft</th>
-                <th>Paste Raw HTML</th>
-                <th>DevTools ("Edit as HTML")</th>
+                <th>Normal Copy &amp; Paste</th>
+                <th>Browser Inspect Trick</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td>Renders HTML instead of plain text tags</td>
-                <td class="yes">Yes, one click</td>
-                <td class="no">No (pastes literal code)</td>
-                <td class="yes">Manual DOM edit</td>
+                <td>Shows your formatted design instead of raw code</td>
+                <td class="yes">Yes, 1 click</td>
+                <td class="no">No (pastes raw code as text)</td>
+                <td class="yes">Requires manual page editing</td>
               </tr>
               <tr>
-                <td>Keeps <code>&lt;style&gt;</code> and <code>&lt;body&gt;</code> background colors</td>
-                <td class="yes">Yes, automatic</td>
+                <td>Keeps background colors and template styling</td>
+                <td class="yes">Yes, automatically</td>
                 <td class="no">No</td>
-                <td class="no">Lost unless manually wrapped</td>
+                <td class="no">Often lost</td>
               </tr>
               <tr>
                 <td>Works with Desktop Outlook and Apple Mail</td>
@@ -444,13 +431,13 @@
                 <td class="no">No</td>
               </tr>
               <tr>
-                <td>Usable by non-technical teammates</td>
-                <td class="yes">Yes</td>
-                <td class="yes">Easy, but broken output</td>
-                <td class="no">Easy to break the page</td>
+                <td>Easy for anyone on your team</td>
+                <td class="yes">Yes, anyone can use it</td>
+                <td class="yes">Simple, but broken results</td>
+                <td class="no">Easy to break your draft</td>
               </tr>
               <tr>
-                <td>Keeps templates local in your browser</td>
+                <td>Keeps templates private on your computer</td>
                 <td class="yes">Yes (no servers)</td>
                 <td class="yes">Yes</td>
                 <td class="yes">Yes</td>
@@ -465,53 +452,66 @@
     <section class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <h2>Supported Email Clients</h2>
-          <p>Use direct insertion in webmail tabs or clipboard copy for desktop email apps on macOS, Windows, and Linux.</p>
+          <h2>Works Where You Already Write Email</h2>
+          <p>Whether you send from a browser tab or a desktop mail client, ComposeCraft fits right into your workflow.
+          </p>
         </div>
         <div class="cards-2">
           <div class="card">
-            <h3>Direct Insertion (Webmail)</h3>
-            <p>Works inside <strong>Gmail</strong> (<code>mail.google.com</code>), <strong>Outlook on the web</strong> (<code>outlook.office.com</code>, <code>outlook.office365.com</code>, <code>outlook.live.com</code>), and standard <code>contenteditable</code> webmail editors.</p>
+            <h3>Webmail (One-Click Insert)</h3>
+            <p>Drop HTML emails straight into <strong>Gmail</strong>, <strong>Outlook on the web</strong> (Microsoft
+              365, Office 365, and Outlook.com), and most browser-based email editors.</p>
           </div>
           <div class="card">
-            <h3>Clipboard Workflow (Desktop Mail)</h3>
-            <p>Copies formatted <code>text/html</code> with a <code>text/plain</code> fallback so you can paste into <strong>Desktop Outlook</strong> (Windows and Mac), <strong>Apple Mail</strong>, <strong>Thunderbird</strong>, or any rich-text compose box.</p>
+            <h3>Desktop Mail Apps (Copy &amp; Paste)</h3>
+            <p>Copy rich, ready-to-paste HTML for <strong>Desktop Outlook</strong> (Windows and Mac), <strong>Apple
+                Mail</strong>, <strong>Thunderbird</strong>, and other desktop email apps.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- FAQ (matches FAQPage JSON-LD 1:1) -->
+    <!-- FAQ -->
     <section id="faq" class="section">
       <div class="container narrow">
         <div class="section-head">
           <h2>Frequently Asked Questions</h2>
-          <p>Common questions about inserting HTML emails, supported clients, and privacy.</p>
+          <p>Everything you need to know before installing ComposeCraft.</p>
         </div>
         <div class="faq-list">
           <article class="faq-item">
-            <h3>How do I insert an HTML email into Gmail without it showing raw code?</h3>
-            <p>Open a compose window in Gmail, click the ComposeCraft icon, load your .html file or paste the HTML source, and click Insert into Compose. ComposeCraft inserts the rendered HTML into Gmail's message box instead of pasting raw tags as text.</p>
+            <h3>How do I send an HTML email in Gmail without raw code showing up?</h3>
+            <p>Open a new message in Gmail, click the ComposeCraft icon in Chrome, load your .html file or paste your
+              template code, and click Insert into Compose. ComposeCraft drops the formatted email right into your
+              message box instead of pasting raw code.</p>
           </article>
           <article class="faq-item">
-            <h3>How do I paste an HTML email template into Desktop Outlook?</h3>
-            <p>Load or paste your HTML in ComposeCraft and click Copy to Clipboard. It writes both rich text/html and a plain-text fallback to your clipboard so you can click inside Desktop Outlook's compose area and press Ctrl+V on Windows or Cmd+V on Mac.</p>
+            <h3>How do I paste an HTML newsletter into Desktop Outlook?</h3>
+            <p>Load or paste your HTML template in ComposeCraft and click Copy to Clipboard. Then click inside your
+              Desktop Outlook message body and press Ctrl+V on Windows or Cmd+V on Mac. Your email pastes with its
+              formatting intact.</p>
           </article>
           <article class="faq-item">
-            <h3>Does ComposeCraft keep style tags and body background colors?</h3>
-            <p>Yes. Starting in v1.1.0, when you insert a full HTML document into a webmail editor, ComposeCraft extracts style blocks from head and moves body styles, bgcolor, text color, and dir attributes onto a wrapper div so the layout stays intact.</p>
+            <h3>Will my email colors, backgrounds, and styles stay intact?</h3>
+            <p>Yes. ComposeCraft carries over your template's embedded styles, background colors, text colors, and
+              layout formatting so your email looks the way it was designed.</p>
           </article>
           <article class="faq-item">
-            <h3>Is ComposeCraft private? Does it upload my email templates?</h3>
-            <p>Yes, ComposeCraft runs 100% locally and collects no user data. There are no accounts, no analytics, no remote scripts, and no servers. Your HTML stays in your browser and only goes to your clipboard or the open compose tab when you click a button.</p>
+            <h3>Is ComposeCraft safe and private? Does it upload my emails?</h3>
+            <p>Yes, ComposeCraft is completely private. There are no accounts, no tracking, and no servers. Everything
+              stays inside your browser on your computer and is only copied to your clipboard or placed into your open
+              draft when you click a button.</p>
           </article>
           <article class="faq-item">
-            <h3>What is the difference between Insert into Compose and Copy to Clipboard?</h3>
-            <p>Insert into Compose puts rendered HTML straight into the active browser tab's compose box (for Gmail and Outlook on the web). Copy to Clipboard writes formatted HTML to your system clipboard so you can paste into desktop mail apps like Desktop Outlook or Apple Mail.</p>
+            <h3>When should I use Insert into Compose vs. Copy to Clipboard?</h3>
+            <p>Use Insert into Compose when you are writing an email in a Chrome tab (such as Gmail or Outlook on the
+              web). Use Copy to Clipboard when you want to paste your formatted email into a desktop app like Desktop
+              Outlook or Apple Mail.</p>
           </article>
           <article class="faq-item">
-            <h3>Does ComposeCraft work on both macOS and Windows?</h3>
-            <p>Yes. ComposeCraft works in Chrome on macOS, Windows, and Linux, and shows Cmd+V paste hints on macOS and Ctrl+V on Windows and Linux.</p>
+            <h3>Does ComposeCraft work on both Mac and Windows?</h3>
+            <p>Yes. ComposeCraft works anywhere Google Chrome runs, including macOS, Windows, and Linux, and
+              automatically shows Cmd+V instructions on Mac and Ctrl+V on Windows.</p>
           </article>
         </div>
       </div>
@@ -522,22 +522,15 @@
       <div class="container">
         <div class="cta-banner">
           <div>
-            <h2>Try ComposeCraft in Chrome</h2>
-            <p>Free on the Chrome Web Store, with no sign-up and no data collection.</p>
+            <h2>Send Your Next HTML Email in Seconds</h2>
+            <p>Install ComposeCraft free from the Chrome Web Store. No sign-up, no limits, and 100% private.</p>
           </div>
           <div class="cta-banner-actions">
-            <a
-              class="btn btn-white"
+            <a class="btn btn-white"
               href="https://chromewebstore.google.com/detail/composecraft/fchhdciioadhdnmifmcidpinlknbghii"
-              target="_blank"
-              rel="noopener noreferrer"
-            >Install ComposeCraft</a>
-            <a
-              class="btn btn-coffee"
-              href="https://buymeacoffee.com/zeospec"
-              target="_blank"
-              rel="noopener noreferrer"
-            >☕ Buy me a coffee</a>
+              target="_blank" rel="noopener noreferrer">Add to Chrome (Free)</a>
+            <a class="btn btn-coffee" href="https://buymeacoffee.com/zeospec" target="_blank"
+              rel="noopener noreferrer">☕ Buy me a coffee</a>
           </div>
         </div>
       </div>
@@ -547,18 +540,18 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>ComposeCraft</strong> &bull; Built by
+        <strong>ComposeCraft</strong> &bull; Made by
         <a href="https://zeospec.com" target="_blank" rel="noopener noreferrer">ZeoSpec</a>
       </div>
       <nav class="footer-links" aria-label="Footer links">
-        <a href="https://chromewebstore.google.com/detail/composecraft/fchhdciioadhdnmifmcidpinlknbghii" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
+        <a href="https://chromewebstore.google.com/detail/composecraft/fchhdciioadhdnmifmcidpinlknbghii" target="_blank"
+          rel="noopener noreferrer">Chrome Web Store</a>
         <a href="https://github.com/zeospec/ComposeCraft" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="llms.txt">llms.txt</a>
-        <a href="sitemap.xml">Sitemap</a>
         <a href="https://buymeacoffee.com/zeospec" target="_blank" rel="noopener noreferrer">Buy me a coffee</a>
       </nav>
     </div>
   </footer>
 </body>
+
 </html>
